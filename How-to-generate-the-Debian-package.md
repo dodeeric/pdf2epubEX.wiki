@@ -34,7 +34,7 @@ control:
 
 postinst:
 
-`apt-get install /tmp/pdf2htmlEX-0.18.8.rc2-master-20200820-ubuntu-20.04-x86_64.deb`<br>
+`apt-get install /tmp/pdf2htmlEX-0.18.8.rc2-master-20200820-ubuntu-20.04-x86_64.deb`<br> ==> NOK!
 `rm /tmp/pdf2htmlEX-0.18.8.rc2-master-20200820-ubuntu-20.04-x86_64.deb`<br>
 `chmod +x /usr/local/bin/pdf2epubEX.sh`<br>
 `ln -s /usr/local/bin/pdf2epubEX.sh /usr/local/bin/pdf2epubEX`<br>
