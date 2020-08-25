@@ -17,6 +17,8 @@ All from directory `debpkgs`:
 
 Result: `pdf2epubEX-3.0.1-1-amd64.deb`
 
+Test: `lintian pdf2epubEX-3.0.1-1-amd64.deb`
+
 - Files:
 
 control:
