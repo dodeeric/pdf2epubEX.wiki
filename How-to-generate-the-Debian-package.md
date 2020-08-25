@@ -15,9 +15,7 @@ All from directory `debpkgs`:
 `chmod 775 pdf2epubEX-3.0.1-1-amd64/DEBIAN/postinstpostinst`<br>
 `dpkg-deb --build pdf2epubEX-3.0.1-1-amd64/`
 
-- Result: 
-
-`pdf2epubEX-3.0.1-1-amd64.deb`
+Result: `pdf2epubEX-3.0.1-1-amd64.deb`
 
 - Files:
 
