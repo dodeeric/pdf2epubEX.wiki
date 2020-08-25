@@ -1,23 +1,23 @@
-How to generate the Debian package `pdf2epubEX-3.0.1-1-amd64.deb`.
+How to generate the Debian package `pdf2epubex-3.0.1-1-amd64.deb`.
 
 All from directory `debpkgs`:
 
 - File structure:
 
-`pdf2epubEX-3.0.1-1-amd64/DEBIAN/control`<br>
-`pdf2epubEX-3.0.1-1-amd64/DEBIAN/postinst`
+`pdf2epubex-3.0.1-1-amd64/DEBIAN/control`<br>
+`pdf2epubex-3.0.1-1-amd64/DEBIAN/postinst`
 
-`pdf2epubEX-3.0.1-1-amd64/usr/local/bin/pdf2epubEX.sh`<br>
-`pdf2epubEX-3.0.1-1-amd64/tmp/pdf2htmlEX-0.18.8.rc2-master-20200820-ubuntu-20.04-x86_64.deb`
+`pdf2epubex-3.0.1-1-amd64/usr/local/bin/pdf2epubEX.sh`<br>
+`pdf2epubex-3.0.1-1-amd64/tmp/pdf2htmlEX-0.18.8.rc2-master-20200820-ubuntu-20.04-x86_64.deb`
 
 - Commands: 
 
-`$ chmod 775 pdf2epubEX-3.0.1-1-amd64/DEBIAN/postinstpostinst`<br>
-`$ dpkg-deb --build pdf2epubEX-3.0.1-1-amd64/`
+`$ chmod 775 pdf2epubex-3.0.1-1-amd64/DEBIAN/postinstpostinst`<br>
+`$ dpkg-deb --build pdf2epubex-3.0.1-1-amd64/`
 
-Result: `pdf2epubEX-3.0.1-1-amd64.deb`
+Result: `pdf2epubex-3.0.1-1-amd64.deb`
 
-Test: `lintian pdf2epubEX-3.0.1-1-amd64.deb`
+Test: `lintian pdf2epubex-3.0.1-1-amd64.deb`
 
 - Files:
 
