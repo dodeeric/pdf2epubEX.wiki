@@ -7,8 +7,8 @@ All from directory `debpkgs`:
 `pdf2epubEX-3.0.1-1-amd64/DEBIAN/control`<br>
 `pdf2epubEX-3.0.1-1-amd64/DEBIAN/postinst`
 
-`pdf2epubEX-3.0.1-1-amd64/DEBIAN/usr/local/bin/pdf2epubEX.sh`<br>
-`pdf2epubEX-3.0.1-1-amd64/DEBIAN/tmp/pdf2htmlEX-0.18.8.rc2-master-20200820-ubuntu-20.04-x86_64.deb`
+`pdf2epubEX-3.0.1-1-amd64/usr/local/bin/pdf2epubEX.sh`<br>
+`pdf2epubEX-3.0.1-1-amd64/tmp/pdf2htmlEX-0.18.8.rc2-master-20200820-ubuntu-20.04-x86_64.deb`
 
 - Commands: 
 
