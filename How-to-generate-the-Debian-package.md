@@ -71,8 +71,11 @@ pdf2epubEX:
 
 - Debian repository:
 
-With my own domain: h​ttps://repository.dodeeric.be/apt/<br>
-Without my own domain: h​ttps://apt.fury.io/dodeeric/
+With my own domain:
+httpss://repository.dodeeric.be/apt/<br>
+Without my own domain:
+https://apt.fury.io/dodeeric/<br>
+https://dodeeric.fury.land/apt/
 
 Add the repository:
 
