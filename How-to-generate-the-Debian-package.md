@@ -76,4 +76,6 @@ Without my own domain: h​ttps://apt.fury.io/dodeeric/
 
 Add the repository:
 
-`$ sudo echo "deb [trusted=yes] https://repository.dodeeric.be/apt/ /" > /etc/apt/sources.list.d/dodeeric.list`
+`$ sudo echo "deb [trusted=yes] https://repository.dodeeric.be/apt/ /" > /etc/apt/sources.list.d/dodeeric.list` ==> NOK
+
+`sudo echo "deb [trusted=yes] https://repository.dodeeric.be/apt/ /" > /tmp/dodeeric.list ; sudo mv /tmp/dodeeric.list /etc/apt/sources.list.d/`
