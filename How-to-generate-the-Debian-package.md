@@ -1,42 +1,72 @@
-How to generate the Debian package `pdf2epubex-3.0.1-1-amd64.deb`.
+How to generate the Debian package `pdf2epubex-3.0.1-1-all.deb`.
 
-All from directory `debpkgs`:
+All from directory `deb-packages`:
 
 - File structure:
 
-`pdf2epubex-3.0.1-1-amd64/DEBIAN/control`<br>
-`pdf2epubex-3.0.1-1-amd64/DEBIAN/postinst`
+`pdf2epubex-3.0.1-1-all/DEBIAN/control`<br>
+`pdf2epubex-3.0.1-1-all/usr/share/doc/pdf2epubex/copyright`<br>
+`pdf2epubex-3.0.1-1-all/bin/pdf2epubEX` ==> The Bash script
 
-`pdf2epubex-3.0.1-1-amd64/usr/local/bin/pdf2epubEX.sh`<br>
-`pdf2epubex-3.0.1-1-amd64/tmp/pdf2htmlEX-0.18.8.rc2-master-20200820-ubuntu-20.04-x86_64.deb`
+- Ownership:
 
-- Commands: 
+Owner: root
+Rights:
+  all directories & files: chmod 755
+  control file: chmod -x
 
-`$ chmod 775 pdf2epubex-3.0.1-1-amd64/DEBIAN/postinstpostinst`<br>
-`$ dpkg-deb --build pdf2epubex-3.0.1-1-amd64/`
+- Build the package: 
 
-Result: `pdf2epubex-3.0.1-1-amd64.deb`
+`$ sudo dpkg-deb --build pdf2epubex-3.0.1-1-all/`
 
-Test: `lintian pdf2epubex-3.0.1-1-amd64.deb`
+Result: `pdf2epubex-3.0.1-1-all.deb`
+
+- Check the package:
+
+`$ lintian pdf2epubex-3.0.1-1-all.deb`
 
 - Files:
 
 control:
 
-`Package: pdf2epubex`<br>
-`Version: 3.0.1-1`<br>
-`Architecture: amd64`<br>
-`Essential: no`<br>
-`Priority: optional`<br>
-`Depends: poppler-utils, bc, zip, file`<br>
-`Maintainer: Eric Dodemont <eric.dodemont@skynet.be>`<br>
-`Description: Tool to convert a PDF file to a fixed layout ePub file with the layout perfectly retained and all fonts embedded.`
+`Package: pdf2epubex`
+`Version: 3.0.1-1`
+`Architecture: all`
+`Priority: optional`
+`Depends: pdf2htmlex, poppler-utils, bc, zip, file`
+`Maintainer: Eric Dodemont <eric.dodemont@skynet.be>`
+`Section: graphics   `
+`Homepage: https://github.com/dodeeric/pdf2epubEX`
+`Description: Converts a PDF to a fixed layout ePub`
+ `Tool to convert a PDF file to a fixed layout ePub file`
+ `with the layout perfectly retained and all fonts embedded.`
 
-postinst:
+copyright:
 
-`apt-get install /tmp/pdf2htmlEX-0.18.8.rc2-master-20200820-ubuntu-20.04-x86_64.deb` ==> NOK!<br>
-`rm /tmp/pdf2htmlEX-0.18.8.rc2-master-20200820-ubuntu-20.04-x86_64.deb`<br>
-`chmod +x /usr/local/bin/pdf2epubEX.sh`<br>
-`ln -s /usr/local/bin/pdf2epubEX.sh /usr/local/bin/pdf2epubEX`<br>
-`ln -s /usr/local/bin/pdf2epubEX.sh /usr/local/bin/pdf2epubex`<br>
-`ln -s /usr/local/bin/pdf2epubEX.sh /usr/local/bin/pdf2epubex.sh`
+`pdf2epubEX`
+
+`MIT License`
+`Copyright (c) 2020 Eric Dodémont <eric.dodemont@skynet.be>`
+
+`Permission is hereby granted, free of charge, to any person obtaining a copy`
+`of this software and associated documentation files (the "Software"), to deal`
+`in the Software without restriction, including without limitation the rights`
+`to use, copy, modify, merge, publish, distribute, sublicense, and/or sell`
+`copies of the Software, and to permit persons to whom the Software is`
+`furnished to do so, subject to the following conditions:`
+
+`The above copyright notice and this permission notice shall be included in all`
+`copies or substantial portions of the Software.`
+
+`THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR`
+`IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,`
+`FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE`
+`AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER`
+`LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,`
+`OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE`
+`SOFTWARE.`
+
+pdf2epubex:
+
+`#!/bin/bash`
+`...`
