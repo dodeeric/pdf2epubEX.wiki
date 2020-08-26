@@ -64,7 +64,7 @@ copyright:
 `OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE`<br>
 `SOFTWARE.`
 
-pdf2epubex:
+pdf2epubEX:
 
 `#!/bin/bash`<br>
 `...`
