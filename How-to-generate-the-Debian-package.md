@@ -68,3 +68,12 @@ pdf2epubex:
 
 `#!/bin/bash`<br>
 `...`
+
+- Debian repository:
+
+With my own domain: h​ttps://repository.dodeeric.be/apt/<br>
+Without my own domain: h​ttps://apt.fury.io/dodeeric/
+
+Add the repository:
+
+`$ sudo echo "deb [trusted=yes] https://repository.dodeeric.be/apt/ /" > /etc/apt/sources.list.d/dodeeric.list`
