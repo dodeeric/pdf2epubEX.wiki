@@ -10,9 +10,9 @@ All from directory `deb-packages`:
 
 - Ownership:
 
-Owner: root
-Rights:
-  all directories & files: chmod 755
+Owner: root<br>
+Rights:<br>
+  all directories & files: chmod 755<br>
   control file: chmod -x
 
 - Build the package: 
