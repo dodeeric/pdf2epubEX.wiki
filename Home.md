@@ -10,4 +10,4 @@ See the menu on the right.
 
 - Debian package repository @ Gemfury:
 
-[https://repository.dodeeric.be/apt/](https://repository.dodeeric.be/apt/)
+> [https://repository.dodeeric.be/apt/](https://repository.dodeeric.be/apt/)
