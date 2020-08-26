@@ -34,7 +34,7 @@ control:
 `Depends: pdf2htmlex, poppler-utils, bc, zip, file`<br>
 `Maintainer: Eric Dodemont <eric.dodemont@skynet.be>`<br>
 `Section: graphics<br>
-`Homepage: https://github.com/dodeeric/pdf2epubEX`<br>
+```Homepage: https://github.com/dodeeric/pdf2epubEX```<br>
 `Description: Converts a PDF to a fixed layout ePub`<br>
  `Tool to convert a PDF file to a fixed layout ePub file`<br>
  `with the layout perfectly retained and all fonts embedded.`<br>
