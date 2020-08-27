@@ -6,9 +6,9 @@ All from directory `deb-packages`:
 
 - File structure:
 
-`pdf2epubex-3.0.2-1-all/DEBIAN/control` ==> Metadata<br>
-`pdf2epubex-3.0.2-1-all/usr/share/doc/pdf2epubex/copyright` ==> License<br>
-`pdf2epubex-3.0.2-1-all/bin/pdf2epubEX` ==> The main Bash script
+`pdf2epubex_3.0.2-1_all/DEBIAN/control` ==> Metadata<br>
+`pdf2epubex_3.0.2-1_all/usr/share/doc/pdf2epubex/copyright` ==> License<br>
+`pdf2epubex_3.0.2-1_all/bin/pdf2epubEX` ==> The main Bash script
 
 - Ownership:
 
