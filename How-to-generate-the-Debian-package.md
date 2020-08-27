@@ -1,8 +1,8 @@
 How to generate the Debian package `pdf2epubex_3.0.2-1_all.deb`.
 
-`sudo cp -Rf pdf2epubex-3.0.1-1-all pdf2epubex_3.0.2-1_all`
-
 All from directory `deb-packages`:
+
+`$ sudo cp -Rf pdf2epubex-3.0.1-1-all pdf2epubex_3.0.2-1_all`
 
 - File structure:
 
