@@ -17,7 +17,7 @@ Rights: all directories & files: chmod 755; control file: chmod -x
 
 - Build the package: 
 
-`$ sudo dpkg-deb --build pdf2epubex-3.0.1-1-all/`
+`$ sudo dpkg-deb --build pdf2epubex_3.0.2-1_all/`
 
 Result: `pdf2epubex_3.0.2-1_all.deb`
 
