@@ -23,7 +23,7 @@ Result: `pdf2epubex_3.0.2-1_all.deb`
 
 - Check the package:
 
-`$ lintian pdf2epubex_3.0.1-1_all.deb`
+`$ lintian pdf2epubex_3.0.2-1_all.deb`
 
 - Files:
 
