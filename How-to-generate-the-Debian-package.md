@@ -1,12 +1,14 @@
-How to generate the Debian package `pdf2epubex-3.0.1-1-all.deb`.
+How to generate the Debian package `pdf2epubex_3.0.2-1_all.deb`.
+
+`sudo cp -Rf pdf2epubex-3.0.1-1-all pdf2epubex_3.0.2-1_all`
 
 All from directory `deb-packages`:
 
 - File structure:
 
-`pdf2epubex-3.0.1-1-all/DEBIAN/control` ==> Metadata<br>
-`pdf2epubex-3.0.1-1-all/usr/share/doc/pdf2epubex/copyright` ==> License<br>
-`pdf2epubex-3.0.1-1-all/bin/pdf2epubEX` ==> The main Bash script
+`pdf2epubex-3.0.2-1-all/DEBIAN/control` ==> Metadata<br>
+`pdf2epubex-3.0.2-1-all/usr/share/doc/pdf2epubex/copyright` ==> License<br>
+`pdf2epubex-3.0.2-1-all/bin/pdf2epubEX` ==> The main Bash script
 
 - Ownership:
 
@@ -17,18 +19,18 @@ Rights: all directories & files: chmod 755; control file: chmod -x
 
 `$ sudo dpkg-deb --build pdf2epubex-3.0.1-1-all/`
 
-Result: `pdf2epubex-3.0.1-1-all.deb`
+Result: `pdf2epubex_3.0.2-1_all.deb`
 
 - Check the package:
 
-`$ lintian pdf2epubex-3.0.1-1-all.deb`
+`$ lintian pdf2epubex_3.0.1-1_all.deb`
 
 - Files:
 
 control:
 
 `Package: pdf2epubex`<br>
-`Version: 3.0.1-1`<br>
+`Version: 3.0.2-1`<br>
 `Architecture: all`<br>
 `Priority: optional`<br>
 `Depends: pdf2htmlex, poppler-utils, bc, zip, file`<br>
